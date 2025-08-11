@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Surat untuk Kamu 💖</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            font-family: 'Segoe UI', sans-serif;
+            text-align: center;
+            padding: 50px;
+            color: #fff;
+        }
+        h1 {
+            margin-top: 100px;
+            font-size: 2.5em;
+        }
+        button {
+            background-color: #ff6f91;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #ff3e6d;
+        }
+        #letter {
+            display: none;
+            margin-top: 40px;
+            font-size: 1.5em;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        .heart {
+            font-size: 3em;
+            animation: beat 1s infinite;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hai Sayangku 💌</h1>
+    <button onclick="showLetter()">Click</button>
+
+    <div id="letter">
+        <div class="heart">❤️</div>
+        <p>Semangat terus ya sayangku, aku tahu kerjaan kamu nggak gampang...<br>
+        Tapi aku percaya kamu bisa melewatinya! 💪<br>
+        Jangan lupa istirahat sebentar, minum air, dan tarik napas dalam-dalam.<br>
+        Aku selalu di sini dukung kamu, setiap detik, setiap saat ❤<br>
+        Love you more than words can say 💖</p>
+        <div class="heart">❤️</div>
+    </div>
+
+    <script>
+        function showLetter() {
+            document.getElementById('letter').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
